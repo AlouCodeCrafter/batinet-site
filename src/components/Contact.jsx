@@ -70,7 +70,7 @@ export default function Contact() {
                 </span>
                 <div>
                   <strong>Téléphone</strong>
-                  <p><a href="tel:+221769811144">76 981 11 44</a> &nbsp;/&nbsp; <a href="tel:+221781967741">78 196 77 41</a></p>
+                  <p><a href="tel:+221781967741">78 196 77 41</a> &nbsp;/&nbsp; <a href="tel:+221781967741">78 196 77 41</a></p>
                 </div>
               </div>
 
@@ -94,7 +94,7 @@ export default function Contact() {
                 </span>
                 <div>
                   <strong>Adresse</strong>
-                  <p>Rue 22 Prolongé Fass Delorme<br/>Dakar, Sénégal</p>
+                  <p>Ouest Foire - Khandar, en face Salam School Dakar – 2er étage<br/>Dakar, Sénégal</p>
                 </div>
               </div>
             </div>
