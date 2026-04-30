@@ -1,0 +1,90 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,.1);
+}
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: .9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logoWrap { display: flex; align-items: center; gap: .8rem; }
+.logoIcon {
+  width: 80px; height: 50px;
+  background: #C8102E;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 1.4rem; color: white;
+  letter-spacing: -1px;
+}
+.logoText { line-height: 1.1; }
+.logoText strong {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #1A2644;
+  letter-spacing: 2px;
+}
+.logoText small {
+  font-size: .63rem;
+  color: #C8102E;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.links {
+  list-style: none;
+  display: flex;
+  gap: 1.8rem;
+  align-items: center;
+}
+.links a {
+  font-size: .9rem;
+  font-weight: 600;
+  color: #1A2644;
+  transition: color .2s;
+}
+.links a:hover { color: #C8102E; }
+.btnNav {
+  background: #C8102E;
+  color: white !important;
+  padding: .5rem 1.2rem;
+  border-radius: 6px;
+  transition: background .2s !important;
+}
+.btnNav:hover { background: #a00c24 !important; }
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: .3rem;
+}
+.hamburger span {
+  display: block; width: 25px; height: 2px;
+  background: #1A2644; border-radius: 2px;
+  transition: .3s;
+}
+
+@media (max-width: 680px) {
+  .links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: white;
+    padding: 1rem 1.5rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,.1);
+    gap: 1rem;
+  }
+  .links.open { display: flex; }
+  .hamburger { display: flex; }
+}

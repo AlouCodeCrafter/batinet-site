@@ -1,0 +1,18 @@
+.topbar {
+  background: #1A2644;
+  color: rgba(255,255,255,.75);
+  font-size: .82rem;
+  padding: .45rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.topbar a { color: rgba(255,255,255,.75); }
+.topbar a:hover { color: #fff; }
+.left, .right { display: flex; align-items: center; gap: 1.2rem; }
+.left span, .right span { display: flex; align-items: center; gap: .35rem; }
+
+@media (max-width: 680px) {
+  .topbar { justify-content: center; font-size: .75rem; }
+}
